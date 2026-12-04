@@ -29,7 +29,7 @@ The dashboard also provides individual provider breakdowns and dynamic rankings 
 * Interactive dashboard development
 
 ## Dashboard Preview
-[View the Interactive Medicare Dashboard on Tableau Public](https://public.tableau.com:9443/views/HospitalPaymentDischargeBenchmarkAnalysis/Dashboard2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[View the Interactive Medicare Dashboard on Tableau Public](https://public.tableau.com/app/profile/daniel.san.andres/viz/HospitalPaymentDischargeBenchmarkAnalysis/Dashboard2)
 
 ![Medicare Provider Payment Dashboard](dashboards/sm_Medicare_Screenshot.png)
 
