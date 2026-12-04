@@ -1,4 +1,4 @@
---Verifying Ruca Codes to City/State Providers
+-- Aggregates provider metrics by city, state, DRG, and RUCA. Used in Tableau to support benchmarking for cities associated with multiple RUCA classifications.
 ```
 select distinct
   provider_city,
