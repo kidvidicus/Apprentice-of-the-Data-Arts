@@ -29,7 +29,7 @@ The dashboard also provides individual provider breakdowns and dynamic rankings 
 * Interactive dashboard development
 
 ## Dashboard Preview
-![Medicare Provider Payment Dashboard](dashboards/Medicare_Screenshot.png)
+![Medicare Provider Payment Dashboard](dashboards/sm_Medicare_Screenshot.png)
 
 ## Project Deliverables
 * PostgreSQL SQL scripts
